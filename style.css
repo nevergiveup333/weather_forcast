@@ -1,0 +1,112 @@
+body {
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  background: linear-gradient(135deg, #ff6a00 0%, #ee0979 50%, #50e3c2 100%);
+  color: #fff;
+  text-align: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.weather-app {
+  background: linear-gradient(120deg, #ffecd2 0%, #fcb69f 100%);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  padding: 40px 30px 30px 30px;
+  border-radius: 25px;
+  width: 420px;
+  margin: auto;
+  color: #222;
+  position: relative;
+  border: 2px solid #fff6;
+}
+
+input {
+  padding: 12px;
+  width: 65%;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1em;
+  background: #fffbe7;
+  color: #222;
+  box-shadow: 0 2px 8px #ee097944;
+  margin-bottom: 18px;
+  outline: none;
+  transition: box-shadow 0.2s;
+}
+input:focus {
+  box-shadow: 0 4px 16px #ee097988;
+}
+
+button {
+  padding: 12px 22px;
+  margin-left: 10px;
+  background: linear-gradient(90deg, #ee0979 0%, #ff6a00 100%);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1em;
+  font-weight: bold;
+  color: #fff;
+  box-shadow: 0 2px 8px #ee097944;
+  transition: background 0.2s, transform 0.2s;
+}
+button:hover {
+  background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+  transform: scale(1.07);
+}
+
+.result {
+  margin-top: 24px;
+  font-size: 20px;
+  background: linear-gradient(90deg, #50e3c2 0%, #fcb69f 100%);
+  border-radius: 12px;
+  padding: 18px;
+  color: #222;
+  box-shadow: 0 2px 8px #50e3c244;
+}
+
+.recommendation {
+  margin-top: 30px;
+  padding: 22px;
+  background: linear-gradient(90deg, #ffecd2 0%, #fcb69f 100%);
+  border-radius: 16px;
+  font-size: 21px;
+  box-shadow: 0 4px 16px #ee097944;
+  color: #222;
+  border: 1.5px solid #ff6a00;
+}
+
+
+.weather-app h1 {
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  font-size: 2.7em;
+  margin-bottom: 24px;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 12px #ee097944;
+  background: linear-gradient(90deg, #ee0979 0%, #ff6a00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+input {
+  font-size: 1.1em;
+  background: #f7f7f7;
+  color: #333;
+  box-shadow: 0 2px 8px #00000022;
+}
+
+button {
+  font-size: 1.1em;
+  font-weight: bold;
+  transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background: #e68900;
+  transform: scale(1.05);
+}
